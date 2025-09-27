@@ -1,16 +1,45 @@
-# React + Vite
+# Background Color Changer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React app to change the background color of the page using a set of color buttons. Built with Vite, React, and Tailwind CSS.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Instantly change the background color by clicking a button
+- Responsive and modern UI with Tailwind CSS
+- Built with React functional components and hooks
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Install dependencies
 
-## Expanding the ESLint configuration
+```sh
+npm install
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Run the development server
+
+```sh
+npm run dev
+```
+
+### Build for production
+
+```sh
+npm run build
+```
+
+### Preview the production build
+
+```sh
+npm run preview
+```
+
+## Project Structure
+
+- `src/App.jsx` — Main app component with color buttons
+- `src/main.jsx` — Entry point
+- `src/index.css` — Tailwind CSS import
+
+## License
+
+MIT
